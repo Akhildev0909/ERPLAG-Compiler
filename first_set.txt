@@ -1,0 +1,73 @@
+program DECLARE DEF DRIVERDEF
+moduleDeclarations DECLARE E
+moduleDeclaration DECLARE
+otherModules DEF E 
+driverModule DRIVERDEF
+module DEF
+ret RETURNS
+input_plist ID
+a1 COMMA
+output_plist ID
+a2 COMMA
+dataType INTEGER REAL BOOLEAN ARRAY
+type INTEGER REAL BOOLEAN
+moduleDef START
+range_arrays PLUS MINUS NUM ID
+statements GET_VALUE PRINT ID SQBO USE DECLARE SWITCH FOR WHILE E
+statement GET_VALUE PRINT ID SQBO USE DECLARE SWITCH FOR WHILE
+ioStmt GET_VALUE PRINT
+boolConstt TRUE FALSE
+array_element_for_print ID
+id_num_rnum ID NUM RNUM
+var_print ID NUM RNUM TRUE FALSE
+a3 SQBO E
+simpleStmt ID SQBO USE
+assignmentStmt ID
+whichStmt ASSIGNOP SQBO
+lvalueIDStmt ASSIGNOP
+lvalueARRStmt SQBO
+index_arr PLUS MINUS NUM ID
+new_index NUM ID
+sign PLUS MINUS E
+moduleReuseStmt SQBO USE
+actual_para_list ID NUM RNUM TRUE FALSE
+a11 SQBO
+optional SQBO E
+idList ID
+a4 COMMA E
+expression ID NUM RNUM BO TRUE FALSE PLUS MINUS
+u PLUS MINUS
+new_nt BO ID NUM RNUM
+unary_op PLUS MINUS
+arithmeticOrBooleanExpr ID NUM RNUM BO TRUE FALSE
+a5 AND OR E
+anyTerm ID NUM RNUM BO TRUE FALSE
+a6 LE LT GE GT EQ NE
+arithmeticExpr ID NUM RNUM BO
+a7 PLUS MINUS E 
+term ID NUM RNUM BO
+a8 MUL DIV
+factor NUM RNUM TRUE FALSE BO ID
+a9 SQBO E
+element_index_with_expressions PLUS MINUS ID NUM RNUM TRUE FALSE BO
+a12 NUM ID BO
+arrExpr ID NUM RNUM TRUE FALSE BO
+arr_n4 PLUS MINUS E
+arrTerm ID NUM RNUM TRUE FALSE BO
+arr_n5 MUL DIV E
+arrFactor ID NUM RNUM TRUE FALSE BO
+op1 PLUS MINUS E
+op2 MUL DIV
+logicalOp AND OR
+relationalOp LT LE GT GE EQ NE
+declareStmt DECLARE
+conditionalStmt SWITCH
+case_stmts CASE
+a10 CASE E
+value NUM TRUE FALSE
+deflt DEFAULT E
+iterativeStmt FOR WHILE
+range_for_loop PLUS MINUS E
+index_for_loop PLUS MINUS E
+new_index_for_loop NUM
+sign_for_loop PLUS MINUS E

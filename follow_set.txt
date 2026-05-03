@@ -1,0 +1,21 @@
+moduleDeclarations DEF DRIVERDEF
+otherModules DRIVERDEF
+ret START
+a1 SQBC
+a2 SQBC
+statements END BREAK
+a3 BC
+sign NUM ID
+a11 SEMICOL
+optional USE
+a4 SQBC
+a5 SEMICOL
+a6 AND OR
+a7 LE LT GE GT EQ NE BC
+a8 PLUS MINUS
+a9 MUL DIV
+arr_n4 SQBC
+arr_n5 PLUS MINUS SQBC
+a10 DEFAULT
+deflt END
+sign_for_loop NUM

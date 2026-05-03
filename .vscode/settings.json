@@ -1,0 +1,13 @@
+{
+<<<<<<< HEAD
+    "C_Cpp.errorSquiggles": "enabled",
+    "files.associations": {
+        "parserdef.h": "c",
+        "lexertype.h": "c",
+        "hashtype.h": "c"
+=======
+    "files.associations": {
+        "lexertype.h": "c"
+>>>>>>> 2649c792372e0d210fcf028cf746572c4edfab09
+    }
+}
